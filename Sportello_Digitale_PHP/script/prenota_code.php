@@ -12,11 +12,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($data < date('Y-m-d')) {
         $errore = "Data nel passato";
-    } elseif (!preg_match('/^\d{2}:\d{2}$/', $ora)) {
+    } elseif (!preg_match('/^\d{2}:\d{2}$/', $ora)) { // preg_match verifica il formato
         $errore = "Ora non valida";
-    } elseif (strlen($cf) != 16) {
+    } elseif (strlen($cf) != 16) { //strlen conta i caratteri
         $errore = "Codice fiscale non valido";
-    } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    } elseif (!filter_var($email, FILTER_VALIDATE_EMAIL)) { //f ilter_var verifica il formato email
         $errore = "Email non valida";
     }
 

@@ -1,4 +1,5 @@
 <?php
+// Serve per cambiare lo stato di una prenotazione
 include 'auth.php';
 $id=$_POST['id']; $az=$_POST['azione'];
 $rows=file('../csv/prenotazioni.csv');

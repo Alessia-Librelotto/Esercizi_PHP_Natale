@@ -1,4 +1,5 @@
 <?php include '../script/dashboard_code.php'; ?>
+
 <!DOCTYPE html>
 <html>
 <body>
@@ -17,7 +18,14 @@
     <th>Azioni</th>
 </tr>
 
-<?php foreach ($rows as $r): 
+
+<?php 
+/* Per ogni riga:
+- divide la stringa usando ;
+- ottiene un array $c
+- scarta la riga se ha meno di 9 campi */
+
+foreach ($rows as $r): 
     $c = explode(';', $r);
     if (count($c) < 9) continue;
 ?>
