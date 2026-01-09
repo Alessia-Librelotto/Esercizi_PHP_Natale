@@ -1,0 +1,4 @@
+//password123
+id;username;password_hash;ruolo
+1;admin;$2y$10$W21/Z/79774GSQ/txdfcZ.5/vOvPvK/J.PmxUROtwkZMrB1DG5Dw.;ADMIN
+2;operatore1;$2y$10$W21/Z/79774GSQ/txdfcZ.5/vOvPvK/J.PmxUROtwkZMrB1DG5Dw.;OPERATORE
